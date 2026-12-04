@@ -47,6 +47,8 @@ These protocols are selected to cover different performance characteristics whil
 
 The figure of merit used to evaluate the performance of the quantum computer is the <a>Metric Score (MS)</a>, where normalized benchmark scores are combined using a weighted average across the different instances and benchmarks.
 
+This is version 1.0 of the Metriq Benchmark Suite. Future updates may introduce new benchmark protocols, instance parameters, and evaluation metrics.
+
 ## Devices being benchmarked
 
 The composite-score evaluation reported in the publication includes 11 quantum processors from five hardware providers.
